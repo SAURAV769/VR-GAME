@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <TextureView
+        android:id="@+id/cameraView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <com.tagarena.game.HudView
+        android:id="@+id/hudView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <Button
+        android:id="@+id/fireButton"
+        android:layout_width="112dp"
+        android:layout_height="112dp"
+        android:layout_gravity="bottom|start"
+        android:layout_margin="20dp"
+        android:background="@drawable/bg_btn_fire"
+        android:text="FIRE"
+        android:textColor="#FFFFFF"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/reloadButton"
+        android:layout_width="96dp"
+        android:layout_height="46dp"
+        android:layout_gravity="bottom|start"
+        android:layout_marginStart="144dp"
+        android:layout_marginBottom="22dp"
+        android:background="@drawable/bg_btn_dark"
+        android:text="RELOAD"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/weaponButton"
+        android:layout_width="96dp"
+        android:layout_height="46dp"
+        android:layout_gravity="bottom|start"
+        android:layout_marginStart="144dp"
+        android:layout_marginBottom="76dp"
+        android:background="@drawable/bg_btn_dark"
+        android:text="GUN"
+        android:textColor="#00E5FF"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_margin="14dp"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/scanButton"
+            android:layout_width="118dp"
+            android:layout_height="42dp"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/bg_btn_dark"
+            android:text="COLOR SCAN"
+            android:textColor="#00E5FF"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/torchButton"
+            android:layout_width="118dp"
+            android:layout_height="38dp"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/bg_btn_dark"
+            android:text="LIGHT OFF"
+            android:textColor="#FFE082"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/exitButton"
+            android:layout_width="118dp"
+            android:layout_height="36dp"
+            android:background="@drawable/bg_btn_dark"
+            android:text="EXIT"
+            android:textColor="#FF8A80"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/startButton"
+        android:layout_width="190dp"
+        android:layout_height="56dp"
+        android:layout_gravity="center_horizontal|bottom"
+        android:layout_marginBottom="86dp"
+        android:background="@drawable/bg_btn_cyan"
+        android:text="START MATCH"
+        android:textColor="#04101A"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+</FrameLayout>

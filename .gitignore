@@ -1,0 +1,26 @@
+# Gradle and build outputs
+.gradle/
+build/
+**/build/
+**/.gradle/
+
+# Local config and secrets
+local.properties
+*.keystore
+*.jks
+
+# Built APKs
+*.apk
+*.idsig
+*.aab
+
+# IDE files
+.idea/
+.project
+.settings/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
